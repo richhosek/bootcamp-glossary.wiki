@@ -38,7 +38,7 @@
 
 **[[callback|Javascript Callbacks]]** - a function that is passed to another function as an argument
 
-**anonymous function** - a function without a name or declaration. Anonymous functions are used when creating a function with a function expression, or when passing them as callbacks to other functions:
+**anonymous function** - a function without a name or declaration. Anonymous functions are used when creating a function with a function expression, or when passing them as callbacks to other functions. This is also known as a function expression.
 
     // Example of an anonymous function passed as a callback to the jQuery get method
     $.get('url').success(function(data) { 
