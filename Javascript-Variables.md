@@ -10,7 +10,7 @@
     - float - a number with a decimal point in it. `1.5, -7.023, 0.0934`
 * **boolean** - a value that has one of two values, `true` or `false`. Can also be represented as `1` or `0`.
 
-Other types that are available are array, object, undefined
+Other types that are available are [[array|Javascript Array]], [[object]], [[undefined]]
 
 **dynamic typing** - In Javascript, a variable isn't locked into a specific type. That is, the same variable that holds a string, can later be assigned a numeric or boolean value.
 
