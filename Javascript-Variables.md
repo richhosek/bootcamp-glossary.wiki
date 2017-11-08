@@ -1,6 +1,12 @@
 ## Variables
 **variable** - A container that holds a value that can be set (assigned), updated (changed), read (referenced).
 
+**declare** - Before you use a variable, you should declare it with the `var` keyword. Multiple variables can be declared on the same line separated by commas. You can also assign an initial value during declaration.
+
+    var something;
+    var firstNumber, secondNumber;
+    var somethingElse = "And now for something completely different.";
+
 **type** - variables in JavaScript are dynamically typed. The three basic types are:
 
 * **string** - A series of characters. `"Hello", "The best movie ever is The Princess Bride", "285f3696-baf9-447a-ab5c-719692c7ed25
