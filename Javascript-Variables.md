@@ -14,4 +14,6 @@ Other types that are available are array, object, undefined
 
 **dynamic typing** - In Javascript, a variable isn't locked into a specific type. That is, the same variable that holds a string, can later be assigned a numeric or boolean value.
 
-`var something = "Something"; something = 1; something = true;`
+    var something = "Something";
+    something = 1;
+    something = true;
