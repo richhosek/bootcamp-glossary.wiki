@@ -4,7 +4,7 @@ Node.js is a version of javascript that runs outside the web browser and is used
 
 **http** - A Node Package that facilitates communication over http -- the protocol
 
-**package** - a library of code use to simplify development of node features in a modular fashion. 
+**[package][Node.js Package]** - a library of code use to simplify development of node features in a modular fashion. 
 
 **npm** - Node Package Manager, a command line tool to install and manage node packages.
 
