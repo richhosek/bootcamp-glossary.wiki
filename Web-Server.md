@@ -28,4 +28,6 @@ A Web Server is responsible for serving Web Content to Web Clients.
 
 **api** - Application Programming Interface, for a web service, this is the collection of endpoints that make up the service.
 
+**port** - a number after the server portion of a URL that specifies which port on the server to send the request. By default, web requests to go port 80, but if you specify a different port, you can run additional services or sites on the same IP address.
 
+**IP address** - Internet Protocol Address, the four part numeric address that is unique to a web server on the public Internet. 
