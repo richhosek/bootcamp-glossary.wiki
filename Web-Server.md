@@ -12,6 +12,10 @@ A Web Server is responsible for serving Web Content to Web Clients.
 
 **response** - Information that is received **from** the server
 
+**route** - a specific url or endpoint that points to a particular resource or service.
+
+**routing** - redirecting the logic of a web server based on a route
+
 **get** - a method of http that requests a certain resource (web page, image, service result, etc.) A GET does not have a body, all information about the request must be in the URL.
 
 **post** - a method of http that sends information to the server (form submission, object creation, etc.) A POST method usually has a body that contains a payload of information in key/value pairs, or an object.
